@@ -1,34 +1,44 @@
-# top level stuff
-highlighter: rouge
-markdown: rdiscount
-rdiscount:
-  extensions: [smart]
-permalink: /:title
-paginate: 5
-safe: true
-gems: [jekyll-paginate, 'kramdown']
-
-# edit here to achieve your personal greatness
+# Site
 url: https://about.joncjones.com
+baseurl: "" # served from the root of the custom domain
 title: Jonathan Jones
+tagline: Software Engineer
 author: Jonathan Jones
-description: Personal blog and resume
-profile_pic: profile.jpg
-avatar: avatar-blue.svg
-google_analytics: UA-58456683-1
-google_plus: JonathanJones646
-email: jjones646@gmail.com
-github: jjones646
-linkedin: joncjones93
-keybase: jjones646
+description: Software engineer with 10+ years of experience, currently working on security at Microsoft.
+lang: en_US
 
-# needed for travis-ci build
+# Images in static/img
+avatar: avatar-blue.svg
+profile_pic: profile.jpg
+
+# Contact and social links (remove a line to hide that link)
+email: jjones646@gmail.com
+github_username: jjones646
+linkedin_username: joncjones93
+keybase_username: jjones646
+
+# Build
+permalink: /:title
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: atom.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      nav: /blog
+
 exclude:
-  - .gitignore
   - README.md
   - LICENSE
   - Gemfile
   - Gemfile.lock
-  - Rakefile
-  - config.ru
   - vendor

@@ -1,16 +1,46 @@
 ---
-layout: home
+layout: default
 ---
+<section class="hero">
+  <div>
+    <h1>I'm Jonathan&nbsp;Jones, a <em>software engineer</em> working on <mark>security</mark> at Microsoft</h1>
+    <p class="lead">I have 10+ years of software engineering experience, and I love designing and building projects and learning new technologies.</p>
+    <p class="actions">
+      <a class="button" href="{{ '/bio' | relative_url }}">Read my bio</a>
+      <a class="text-link" href="{{ '/projects' | relative_url }}">See my projects</a>
+    </p>
+    <ul class="tags">
+      <li>Computer Engineer</li>
+      <li>Roboticist</li>
+      <li>Maker</li>
+      <li>Entrepreneur</li>
+    </ul>
+  </div>
+  <aside>
+    <img class="portrait" src="{{ '/static/img/' | append: site.avatar | relative_url }}" alt="Cartoon avatar of {{ site.author }}" width="600" height="600">
+    {% include social.html %}
+  </aside>
+</section>
 
-<section id="about">
-	<div class="container">
-	  <div class="avatar">
-		<img class="img-thumbnail jon" src="{{ site.baseurl }}/static/img/{{ site.avatar }}" alt="JonCJones Avatar">
-	  </div>
-	  <h2>I am <strong>{{ site.author }}</strong></h2>
-	  <h3>Computer Engineer, Roboticist, Maker, & Entrepreneur</h3>
-	  <h3>I love designing and building projects and learning new technologies. You can check out some of my projects on my <a href="{{ site.baseurl }}/projects.html">projects page</a>.</h3>
-	  <h3>Contact me via <a href="mailto:{{ site.email }}">email</a> or <a href="http://linkedin.com/in/{{ site.linkedin }}">linkedin</a>.</h3>
-	  {% include social.html %}
-	</div>
+{% if site.posts.size > 0 %}
+<section class="section">
+  <div class="section-head">
+    <h2>Latest post</h2>
+    <a class="text-link" href="{{ '/blog' | relative_url }}">All blogs</a>
+  </div>
+  {% include post-card.html post=site.posts.first level=3 %}
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="section-head">
+    <h2>Featured projects</h2>
+    <a class="text-link" href="{{ '/projects' | relative_url }}">All projects</a>
+  </div>
+  <ul class="project-grid">
+    {% assign featured = site.data.projects | where: "featured", true %}
+    {% for project in featured %}
+      {% include project.html project=project level=3 %}
+    {% endfor %}
+  </ul>
 </section>

@@ -1,0 +1,12 @@
+{% assign project = include.project %}
+<li class="project">
+  <h{{ include.level | default: 2 }}>{{ project.title }}</h{{ include.level | default: 2 }}>
+  <div>
+    {{ project.description | markdownify }}
+    <ul class="project-links">
+      {% if project.code %}<li><a href="{{ project.code }}">{% include icon.html name="github" %}Code<span class="visually-hidden"> for {{ project.title }}</span></a></li>{% endif %}
+      {% if project.video %}<li><a href="{{ project.video }}">{% include icon.html name="youtube" %}Video<span class="visually-hidden"> of {{ project.title }}</span></a></li>{% endif %}
+      {% if project.page %}<li><a href="{{ project.page | relative_url }}">{% include icon.html name="image" %}{{ project.page_label }}<span class="visually-hidden"> for {{ project.title }}</span></a></li>{% endif %}
+    </ul>
+  </div>
+</li>

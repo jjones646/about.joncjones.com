@@ -2,5 +2,8 @@
 layout: page
 title: Projects
 ---
-
-{% include projects.html %}
+<ul class="project-list">
+  {% for project in site.data.projects %}
+    {% include project.html project=project %}
+  {% endfor %}
+</ul>

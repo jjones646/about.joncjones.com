@@ -1,10 +1,5 @@
 source 'https://rubygems.org'
-ruby '2.3.1'
 
-gem 'rdiscount'
-gem 'kramdown'
-gem 'rack-jekyll'
-gem 'rake'
-gem 'puma'
-gem 'github-pages'
-gem 'html-proofer'
+# Same Jekyll and plugin versions that GitHub Pages uses
+gem 'github-pages', group: :jekyll_plugins
+gem 'webrick'

@@ -1,0 +1,14 @@
+{% assign post = include.post %}
+<article class="post-card">
+  {% if post.image %}
+  <a class="post-card-image" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ post.image.path | relative_url }}" alt="">
+  </a>
+  {% endif %}
+  <div>
+    <h{{ include.level | default: 2 }}><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h{{ include.level | default: 2 }}>
+    {% include post-meta.html post=post %}
+    <p>{{ post.description | default: post.excerpt | strip_html }}</p>
+    {% include tags.html tags=post.tags %}
+  </div>
+</article>

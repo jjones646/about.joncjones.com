@@ -2,5 +2,12 @@
 layout: page
 title: Bio
 ---
-
-{% include bio.html %}
+<div class="bio">
+  <img class="portrait" src="{{ '/static/img/' | append: site.profile_pic | relative_url }}" alt="Portrait of {{ site.author }}" width="350" height="335">
+  <div class="prose">
+    <p class="lead">Hey there! I'm Jonathan Jones - if you want to know more about me, you're in the right place!</p>
+    <p>I have 10+ years of software engineering experience, and I currently work on security at Microsoft.</p>
+    <p>I received a B.S. in Computer Engineering from Georgia Tech in 2015, and received an M.S. in Electrical &amp; Computer Engineering in 2016 - also from Georgia Tech. While there, I was actively involved in <a href="https://robojackets.org/">RoboJackets</a> - a competitive robotics organization.</p>
+    <p>You can check out some of my work on my <a href="{{ '/projects' | relative_url }}">projects page</a>, or read what I've been up to on my <a href="{{ '/blog' | relative_url }}">blog</a>.</p>
+  </div>
+</div>

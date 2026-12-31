@@ -1,0 +1,43 @@
+# Each project needs a title and a description (Markdown is fine).
+# Optional: code, video, and page links. Set "featured: true" to show it on the homepage.
+
+- title: RoboCup Small Size League
+  description: >-
+    Autonomous soccer playing robots. 5 BLDC motor controller, wireless hardware & protocol design for
+    low-latency communications, & RTOS-based firmware for real-time controls. Globally competed for 3 years.
+  code: https://github.com/robojackets/robocup-software
+  video: https://youtu.be/OgLG3iJmgS0
+  page: /robocup
+  page_label: PCBs
+  featured: true
+
+- title: CloudGuard
+  description: A cloud enabled security camera for ARM architecture systems.
+  code: https://github.com/jjones646/cloudguard
+  featured: true
+
+- title: Turtlebot Follower
+  description: Autonomous robot that follows red objects with obstacle avoidance using ROS.
+  code: https://github.com/jjones646/turtlebot-follower
+  video: https://youtu.be/bBsLdz2zpE4
+  featured: true
+
+- title: Pocket Copter
+  description: A micro-sized pre-inspection quadcopter for potentially hazardous inspections.
+  code: https://github.com/gt-quadcopter
+  video: https://youtu.be/yUI8ijVGgE4
+
+- title: AttendanceBot5000
+  description: >-
+    Streaming video device with a [Clicker2](https://www.iclicker.com/) interfaced with a mobile app for
+    keeping you active in the classroom!
+  code: https://github.com/jjones646/AttendanceBot5000
+  video: https://youtu.be/vMG3lciuDgQ
+
+- title: Data Compression
+  description: Advanced data compression techniques in MATLAB for Martin Luther's *I Have a Dream Speech*.
+  code: https://github.com/jjones646/ece6260
+
+- title: DE2 Bot
+  description: Hardware based UART controller & motion algorithms in VHDL for random location traversal.
+  video: https://youtu.be/rQ8RqYC6e7g

@@ -1,6 +1,28 @@
 ---
 layout: page
-title: RoboCup
+title: RoboCup PCBs
+nav: /projects
+boards:
+  - name: Control
+    image: control-board.jpg
+    description: Interfaces all subsystems together, provides LED indicators, & gives access to the system's IMU.
+  - name: Motor
+    image: motor-board.jpg
+    description: Brushless DC motor controller with over-current & protection for 5 motors.
+  - name: Radio
+    image: radio-board.jpg
+    description: Sub-1GHz radio transceiver using the CC1201.
+  - name: Break Beam
+    image: break-beam-board.jpg
+    description: IR sensor breakout boards for ball detection.
 ---
-
-{% include robocup.html %}
+<ul class="board-grid">
+  {% for board in page.boards %}
+  {% assign image = '/static/img/pcb/' | append: board.image | relative_url %}
+  <li>
+    <a href="{{ image }}"><img src="{{ image }}" alt="{{ board.name }} board" loading="lazy"></a>
+    <h2>{{ board.name }}</h2>
+    <p>{{ board.description | escape }}</p>
+  </li>
+  {% endfor %}
+</ul>
