@@ -4,12 +4,12 @@ baseurl: "" # served from the root of the custom domain
 title: Jonathan Jones
 tagline: Software Engineer
 author: Jonathan Jones
-description: Software engineer with 10+ years of experience, currently working on security at Microsoft.
+description: Software engineer who builds and secures large-scale systems, with 10+ years of experience.
 lang: en_US
 
 # Images in static/img
-avatar: avatar-blue.svg
-profile_pic: profile.jpg
+avatar: profile-cartoon.jpg
+profile_pic: profile-cartoon.jpg
 
 # Contact and social links (remove a line to hide that link)
 email: jjones646@gmail.com
